@@ -1,0 +1,1222 @@
+[
+  {
+    "slug": "lynk-co",
+    "titulo": "Lynk & Co",
+    "tipo": "comercial",
+    "etiqueta": "Film de marca",
+    "descripcion": "Un carro y la vida que pasa a su alrededor.",
+    "proporcion": "4:3",
+    "duracion": 90.687,
+    "ancho": 1440,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.3333333333333333,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "sherwin-superpaint",
+    "titulo": "SuperPaint · Sherwin-Williams",
+    "tipo": "comercial",
+    "etiqueta": "Comercial de producto",
+    "descripcion": "El envase como protagonista, con luz y escala de comercial de autos.",
+    "proporcion": "16:9",
+    "duracion": 28.415,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "cafe-santo-domingo",
+    "titulo": "Café Santo Domingo",
+    "tipo": "comercial",
+    "etiqueta": "Comercial",
+    "descripcion": "Del cafetal a la taza: el recorrido del grano en una sola pieza.",
+    "proporcion": "16:9",
+    "duracion": 38.441,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "juan-valdez",
+    "titulo": "Juan Valdez",
+    "tipo": "comercial",
+    "etiqueta": "Comercial",
+    "descripcion": "El café como un mundo: tormenta, tierra y fuego dentro de una cafetera.",
+    "proporcion": "16:9",
+    "duracion": 30.569,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "nubi-guava",
+    "titulo": "NUBI Guava Cloud",
+    "tipo": "comercial",
+    "etiqueta": "Comercial",
+    "descripcion": "Mundo de color para una bebida: moda, set y producto.",
+    "proporcion": "16:9",
+    "duracion": 20.521,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "raw-energy",
+    "titulo": "raw.",
+    "tipo": "comercial",
+    "etiqueta": "Comercial",
+    "descripcion": "Un sorbo y la cocina se abre a otro planeta.",
+    "proporcion": "16:9",
+    "duracion": 20.073,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "londres",
+    "titulo": "Londres",
+    "tipo": "historia",
+    "etiqueta": "Pieza de concepto",
+    "descripcion": "La hora del té en plena calle: un sillón, un taxi pecera y un autobús piscina.",
+    "ancho": 1440,
+    "alto": 1080,
+    "aspecto": 1.3333333333333333,
+    "proporcion": "4:3",
+    "duracion": 28.21,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "el-cantante",
+    "titulo": "El cantante",
+    "tipo": "historia",
+    "etiqueta": "Videoclip",
+    "descripcion": "Un intérprete, un micrófono y un hangar vacío.",
+    "ancho": 1920,
+    "alto": 1080,
+    "aspecto": 1.7777777777777777,
+    "proporcion": "16:9",
+    "duracion": 30.079,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "piratas",
+    "titulo": "Piratas",
+    "tipo": "historia",
+    "etiqueta": "Corto",
+    "descripcion": "Un barco, una tripulación y alguien que los sigue.",
+    "proporcion": "16:9",
+    "duracion": 33.279,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "noche-de-club",
+    "titulo": "Noche de club",
+    "tipo": "historia",
+    "etiqueta": "Escena",
+    "descripcion": "Una noche que cambia de tono en la barra.",
+    "proporcion": "1918:822",
+    "duracion": 47.785,
+    "ancho": 1920,
+    "alto": 822,
+    "audio": true,
+    "aspecto": 2.333333333333333,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 822
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 822
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 822
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 822
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 822
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 822
+      }
+    ]
+  },
+  {
+    "slug": "adora",
+    "titulo": "adora",
+    "tipo": "historia",
+    "etiqueta": "Historia de marca",
+    "descripcion": "Entrevista y fotos de archivo para contar de dónde viene una marca.",
+    "ancho": 1920,
+    "alto": 1080,
+    "aspecto": 1.7777777777777777,
+    "proporcion": "16:9",
+    "duracion": 79.017,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "el-puente",
+    "titulo": "El puente",
+    "tipo": "historia",
+    "etiqueta": "Corto",
+    "descripcion": "Una batalla con lanzas sobre un puente colgante.",
+    "ancho": 1440,
+    "alto": 1080,
+    "aspecto": 1.3333333333333333,
+    "proporcion": "4:3",
+    "duracion": 37.638,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1440,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "criaturas",
+    "titulo": "Criaturas",
+    "tipo": "historia",
+    "etiqueta": "Corto",
+    "descripcion": "Un hombre, un puente en ruinas y lo que salió de la niebla.",
+    "ancho": 1344,
+    "alto": 576,
+    "aspecto": 2.3333333333333335,
+    "proporcion": "1344:576",
+    "duracion": 31.039,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1344,
+        "alto": 576
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1344,
+        "alto": 576
+      }
+    ]
+  },
+  {
+    "slug": "cumple-lilliana",
+    "titulo": "Cumpleaños de Lilliana",
+    "tipo": "historia",
+    "etiqueta": "Película personal",
+    "descripcion": "Un regalo en forma de película: fútbol, concierto y un viaje al espacio.",
+    "ancho": 1920,
+    "alto": 1080,
+    "aspecto": 1.7777777777777777,
+    "proporcion": "16:9",
+    "duracion": 112.404,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "slug": "londres-vertical",
+    "titulo": "Londres · Café en el aire",
+    "tipo": "historia",
+    "etiqueta": "Reel vertical",
+    "descripcion": "Un carro que vuela sobre el tráfico y un café que no se derrama.",
+    "ancho": 1080,
+    "alto": 1920,
+    "aspecto": 0.5625,
+    "proporcion": "9:16",
+    "duracion": 27.258,
+    "audio": true,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      }
+    ]
+  },
+  {
+    "slug": "human-in-the-loop",
+    "titulo": "Human in the Loop",
+    "tipo": "historia",
+    "etiqueta": "Serie vertical",
+    "descripcion": "Entrevistas en formato vertical sobre el oficio en tiempos de IA.",
+    "proporcion": "9:16",
+    "duracion": 40.725,
+    "ancho": 1080,
+    "alto": 1920,
+    "audio": true,
+    "aspecto": 0.5625,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1080,
+        "alto": 1920
+      }
+    ]
+  },
+  {
+    "slug": "jameson-bar",
+    "titulo": "Jameson · El bar",
+    "tipo": "comercial",
+    "etiqueta": "Escena con diálogo",
+    "descripcion": "Dos actores, una barra y una conversación que se sostiene sola.",
+    "proporcion": "16:9",
+    "duracion": 27.468,
+    "ancho": 1276,
+    "alto": 718,
+    "audio": true,
+    "aspecto": 1.777158774373259,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1276,
+        "alto": 718
+      }
+    ]
+  },
+  {
+    "slug": "yunque-maletas",
+    "titulo": "Yunque Maletas",
+    "tipo": "comercial",
+    "etiqueta": "Comercial",
+    "descripcion": "Una maleta cae de un avión y sigue entera.",
+    "proporcion": "16:9",
+    "duracion": 34.759,
+    "ancho": 1276,
+    "alto": 718,
+    "audio": true,
+    "aspecto": 1.777158774373259,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1276,
+        "alto": 718
+      }
+    ]
+  },
+  {
+    "slug": "gran-premio",
+    "titulo": "Gran Premio",
+    "tipo": "historia",
+    "etiqueta": "Pieza deportiva",
+    "descripcion": "Lluvia, velocidad y casco, en blanco y negro.",
+    "proporcion": "16:9",
+    "duracion": 13.977,
+    "ancho": 1280,
+    "alto": 720,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1280,
+        "alto": 720
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1280,
+        "alto": 720
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1280,
+        "alto": 720
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1280,
+        "alto": 720
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1280,
+        "alto": 720
+      }
+    ]
+  },
+  {
+    "slug": "antes-despues",
+    "titulo": "Antes y después",
+    "tipo": "proceso",
+    "etiqueta": "Proceso",
+    "descripcion": "El actor grabado en estudio y la escena terminada.",
+    "proporcion": "4:5",
+    "duracion": 14.271,
+    "ancho": 1080,
+    "alto": 1350,
+    "audio": true,
+    "aspecto": 0.8,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 1080,
+        "alto": 1350
+      }
+    ]
+  },
+  {
+    "slug": "diablo-previs",
+    "titulo": "Del blockout a la toma",
+    "tipo": "proceso",
+    "etiqueta": "Proceso",
+    "descripcion": "Arriba, la toma final. Abajo, el previs con formas simples que la dirigió.",
+    "proporcion": "4:5",
+    "duracion": 26.516,
+    "ancho": 720,
+    "alto": 900,
+    "audio": true,
+    "aspecto": 0.8,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "07.jpg",
+        "ancho": 720,
+        "alto": 900
+      },
+      {
+        "archivo": "08.jpg",
+        "ancho": 720,
+        "alto": 900
+      }
+    ]
+  },
+  {
+    "slug": "titan-de-arena",
+    "titulo": "El titán de arena",
+    "tipo": "historia",
+    "etiqueta": "Corto",
+    "descripcion": "Tres hombres, un desierto y algo que se levanta de la arena.",
+    "proporcion": "16:9",
+    "duracion": 167.089,
+    "ancho": 1920,
+    "alto": 1080,
+    "audio": true,
+    "aspecto": 1.7777777777777777,
+    "medios": {
+      "video": true,
+      "cartel": true,
+      "avance": true
+    },
+    "capturas": [
+      {
+        "archivo": "01.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "02.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "03.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "04.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "05.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "archivo": "06.jpg",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  }
+]

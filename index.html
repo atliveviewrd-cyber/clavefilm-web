@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>CLAVE — Cine publicitario · República Dominicana</title>
+  <meta name="description" content="Cine publicitario hecho con inteligencia artificial y oficio de rodaje. Comerciales, historias y contenido de marca desde República Dominicana.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://clavefilm.com/">
+  <meta property="og:url" content="https://clavefilm.com/">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:title" content="CLAVE — Cine publicitario">
+  <meta property="og:description" content="Cine publicitario hecho con inteligencia artificial y oficio de rodaje.">
+  <meta property="og:image" content="https://clavefilm.com/media/reel.jpg">
+  <meta property="og:image:alt" content="Fotograma del reel de CLAVE">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/inicio.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#trabajos">Saltar a los trabajos</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="CLAVE, inicio"><img src="img/logo-clave.svg" alt="CLAVE" width="112" height="40"></a>
+    <nav aria-label="Navegación principal">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <video class="hero-video" id="hero-video" poster="media/reel.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <img class="hero-brand" src="img/logo-clave.svg" alt="CLAVE" width="225" height="81">
+        <p class="eyebrow">Productora · República Dominicana</p>
+        <h1 id="hero-title">Cine publicitario hecho con inteligencia artificial y oficio de rodaje.</h1>
+        <div class="hero-actions">
+          <button class="button button-primary" type="button" data-open-reel><span class="play-icon" aria-hidden="true">▶</span> Ver el reel con sonido</button>
+          <a class="text-link" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><a href="#trabajos">Ver trabajos <span aria-hidden="true">↓</span></a><button class="motion-toggle" id="hero-toggle" type="button" aria-label="Pausar video de fondo">Pausar <span aria-hidden="true">Ⅱ</span></button></div>
+    </section>
+
+    <section class="work-section section-space" id="trabajos" aria-labelledby="work-title">
+      <div class="section-top wrap"><p class="eyebrow"><span class="section-number">01 /</span> Selección de trabajos</p><span class="small-note">De la idea a la pantalla</span></div>
+      <div class="work-heading wrap"><h2 id="work-title">Que hablen<br>las imágenes.</h2><div class="filters" role="group" aria-label="Filtrar trabajos por tipo"><button type="button" data-filter="todos" aria-pressed="true">Todos <span>22</span></button><button type="button" data-filter="comercial" aria-pressed="false">Comerciales</button><button type="button" data-filter="historia" aria-pressed="false">Historias</button><button type="button" data-filter="proceso" aria-pressed="false">Proceso</button></div></div>
+      <div class="preview-control wrap"><button type="button" class="previews-toggle" id="previews-toggle" aria-pressed="false">Pausar avances Ⅱ</button></div>
+      <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+      <div class="work-grid" id="work-grid" aria-busy="true"></div>
+      <p class="load-error wrap" id="work-error" hidden>No pudimos cargar los trabajos. <button type="button" onclick="location.reload()">Volver a intentar</button></p>
+      <noscript><p>Activa JavaScript para ver los filtros y el reel. También puedes visitar los <a href="trabajos/cafe-santo-domingo.html">trabajos en sus páginas individuales</a>.</p></noscript>
+      <div class="section-end wrap"><span id="work-count">22 piezas. Una misma mirada.</span><a href="#contacto" class="text-link">Tu proyecto puede ser el próximo <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="services section-space" id="servicios" aria-labelledby="services-title"><div class="wrap">
+      <div class="section-top"><p class="eyebrow"><span class="section-number">02 /</span> Qué hacemos</p></div>
+      <div class="services-heading"><h2 id="services-title">La idea marca<br>el formato.</h2><p class="section-intro">Inteligencia artificial.<br>Cámara real. Criterio de cine.</p></div>
+      <div class="services-grid">
+        <article class="service"><span class="service-index">01</span><h3>Comerciales</h3><p>Del guion a la pieza final. Producto, marca y campaña, con el acabado de un rodaje grande.</p></article>
+        <article class="service"><span class="service-index">02</span><h3>Historias y cortos</h3><p>Escenas con actores, diálogo y mundo propio, para marcas que quieren contar algo.</p></article>
+        <article class="service"><span class="service-index">03</span><h3>Contenido para redes</h3><p>Piezas verticales y series cortas, pensadas para el teléfono.</p></article>
+        <article class="service"><span class="service-index">04</span><h3>Previs y storyboard</h3><p>Vemos el comercial antes de producirlo: plano por plano, con cámara y tiempos.</p></article>
+      </div>
+    </div></section>
+
+    <section class="process wrap section-space" id="proceso" aria-labelledby="process-title">
+      <div class="section-top"><p class="eyebrow"><span class="section-number">03 /</span> Cómo trabajamos</p><span class="small-note">El oficio detrás de la imagen</span></div>
+      <h2 id="process-title">Nada al azar.<br>Plano por plano.</h2>
+      <div class="process-layout"><ol class="steps">
+        <li><span class="step-number">01</span><div><h3>Idea y guion</h3><p>Partimos de lo que la marca necesita decir, no de la herramienta.</p></div></li>
+        <li><span class="step-number">02</span><div><h3>Previs</h3><p>Armamos cada plano en 3D con formas simples: cámara, movimiento y duración decididos antes de generar.</p></div></li>
+        <li><span class="step-number">03</span><div><h3>Producción</h3><p>Generamos con IA, grabamos con cámara cuando hace falta y cuidamos personajes, producto y locación para que sean siempre los mismos.</p></div></li>
+        <li><span class="step-number">04</span><div><h3>Montaje, color y sonido</h3><p>Editamos, damos color y diseñamos el sonido como en cualquier comercial de cine.</p></div></li>
+      </ol><div class="process-films" id="process-films"></div></div>
+    </section>
+
+    <section class="contact section-space" id="contacto" aria-labelledby="contact-title"><div class="wrap">
+      <div class="section-top"><p class="eyebrow"><span class="section-number">04 /</span> Hagamos algo juntos</p><span class="small-note">República Dominicana · Para cualquier pantalla</span></div>
+      <div class="contact-layout"><div class="contact-copy"><h2 id="contact-title">¿Tienes una<br>marca y una idea?<br><span>Hablemos.</span></h2><a class="button button-primary contact-main" data-contact="whatsapp" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a><div class="contact-links"><a data-contact="correo"></a><a data-contact="instagram" hidden target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p class="contact-error" data-config-error hidden>No pudimos cargar los datos de contacto. Recarga la página para intentarlo de nuevo.</p></div>
+      <form id="contact-form" class="contact-form"><p class="form-intro">Cuéntanos qué tienes en mente.</p><div class="form-row"><div class="field"><label for="nombre">Tu nombre <span aria-hidden="true">*</span></label><input id="nombre" name="nombre" autocomplete="name" placeholder="¿Cómo te llamas?" maxlength="100" required></div><div class="field"><label for="empresa">Empresa <span class="optional">(opcional)</span></label><input id="empresa" name="empresa" autocomplete="organization" placeholder="Marca o empresa" maxlength="120"></div></div><div class="field"><label for="necesidad">¿Qué necesitas? <span aria-hidden="true">*</span></label><textarea id="necesidad" name="necesidad" rows="4" placeholder="Un comercial, una historia, una idea por explorar…" minlength="5" maxlength="2000" required></textarea></div><button class="form-submit" type="submit" disabled>Hablemos por WhatsApp <span aria-hidden="true">↗</span></button><p class="form-note">Se abrirá WhatsApp con tu mensaje listo para enviar.</p><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></form></div>
+    </div></section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="#inicio" aria-label="CLAVE, volver al inicio"><img src="img/logo-clave.svg" alt="CLAVE" width="112" height="40"></a><p>© <span data-year></span> CLAVE · República Dominicana</p><div class="footer-links"><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a><a href="#inicio" aria-label="Volver arriba">↑</a></div></footer>
+</body>
+</html>
