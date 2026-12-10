@@ -16,7 +16,7 @@ const player = createPlayer(() => {
 
 function resumeHero() {
   if (heroVisible && !userPaused && !motion.matches && !player.isOpen && !document.hidden) {
-    if (!hero.hasAttribute('src')) hero.src = mediaURL('reel.mp4');
+    if (!hero.hasAttribute('src')) hero.src = mediaURL('reel.mp4?v=4');
     hero.play().catch(() => {});
   }
 }
@@ -35,7 +35,7 @@ heroToggle.addEventListener('click', () => {
   userPaused = !hero.paused;
   if (userPaused) hero.pause();
   else {
-    if (!hero.hasAttribute('src')) hero.src = mediaURL('reel.mp4');
+    if (!hero.hasAttribute('src')) hero.src = mediaURL('reel.mp4?v=4');
     hero.play().catch(() => {});
   }
 });
