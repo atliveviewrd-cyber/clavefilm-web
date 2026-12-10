@@ -1,3 +1,4 @@
+import './seguimiento.js';
 import { mediaURL, workURL, duration, getJSON, whatsappURL } from './datos.js';
 export { mediaURL, workURL, duration, getJSON, whatsappURL };
 const root = new URL('../', import.meta.url);
